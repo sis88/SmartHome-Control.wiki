@@ -2,8 +2,20 @@
 
 ## Requirements:
 
+Make sure you install Python 3.X, there is a good guide on How to Install Python on Windows
+https://www.ics.uci.edu/~pattis/common/handouts/pythoneclipsejava/python.html
+
 ### Ubuntu 16.04
-1. 
+1. Clone the Repo into your local drive
+2. Install flask 
+  $ sudo pip install Flask
+3. Install requirements 
+  C:\pip install wtforms
+  C:\pip install redis
+  C:\pip install passlib
+  C:\pip install urllib
+  C:\pip install Mail
+  C:\pip install flask_mysqldb
 
 
 
