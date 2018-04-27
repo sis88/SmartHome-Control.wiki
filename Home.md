@@ -49,3 +49,4 @@ to open your web browser (Google Chrome- recommended), and type
  http://localhost:5000
 
 use **sg@gmail.com** as username and **abc123** as password
+or Create your own account using **REGISTER** link from Home page
