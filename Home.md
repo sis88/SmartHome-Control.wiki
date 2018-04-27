@@ -39,5 +39,5 @@ https://www.ics.uci.edu/~pattis/common/handouts/pythoneclipsejava/python.html
    On command line go to your root directory where you cloned the repo and type 
    C:\smartHome\ python app.py
 
-You will something similar to ![](G:\MDX\Project\Documentation\icons\start.png)
+You will something similar to ![](https://github.com/sis88/SmartHome-Control/blob/master/start.JPG)
    
