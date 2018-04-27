@@ -41,3 +41,11 @@ https://www.ics.uci.edu/~pattis/common/handouts/pythoneclipsejava/python.html
 
 You will something similar to ![](https://github.com/sis88/SmartHome-Control/blob/master/start.JPG)
    
+
+If you get something similar to the above snippet, you are all good to go and the last step is 
+to open your web browser (Google Chrome- recommended), and type  
+ http://0.0.0.0:5000
+ or 
+ http://localhost:5000
+
+use **sg@gmail.com** as username and **abc123** as password
