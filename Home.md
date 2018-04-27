@@ -1,5 +1,9 @@
 **# Welcome to the SmartHome-Control wiki!**
+In this work I have created A VOICE INTERFACE FOR INTELLIGENT ENVIRONMENT. it can be used for controlling intelligent env't using a simple voice command. I used Python flask framework, CSS, HTML and JavaScript along side Google Speech API.
 
+This System is not fully available for deployment it's Under construction, feel free to use and in case if you have to reference you can use my gitHub name. 
+
+ 
 ## Requirements:
 
 Make sure you install Python 3.X, there is a good guide on How to Install Python on Windows
